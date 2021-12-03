@@ -120,7 +120,7 @@ array:
 ![SDL viewer](images/screenshots/SDL_Viewer_13.png)
 
 
-### Constructive solid geometry, December 3, 2021
+### Constructive solid geometry (06112d7d), December 3, 2021
 
 Constructive-solid geometry using signed-distance functions. Basic shapes, Boolean operations, and some 'finishing'
 effects like edge rounding (erosion) are present.
