@@ -1,0 +1,127 @@
+
+This page documents the functionality of `DICOMautomaton` through visual examples. This page also helps track how
+functionality evolves over time, and what functionality currently is (or is not) available.
+
+### Basic functionality (6bf6c9d), October 8, 2021
+
+Main view with images, meshes, and plots active:
+
+[[/images/screenshots/SDL_Viewer_01.png]]
+
+
+Contouring and image adjustment options:
+
+[[/images/screenshots/SDL_Viewer_02.png]]
+
+
+Script writing, compiling, and execution:
+
+[[/images/screenshots/SDL_Viewer_03.png]]
+
+
+Some operations to be added into scripts or run via command line:
+
+[[/images/screenshots/SDL_Viewer_05.png]]
+
+
+Scripts are plain text files!
+
+[[/images/screenshots/SDL_Viewer_09.png]]
+
+
+Drawing / image editing interface:
+
+[[/images/screenshots/SDL_Viewer_04.png]]
+
+
+Real-time plotting, row- and column-profiles at the current mouse position:
+
+[[/images/screenshots/SDL_Viewer_06.png]]
+
+
+Mesh viewing, wireframe:
+
+[[/images/screenshots/SDL_Viewer_07.png]]
+
+
+Mesh viewing, solid:
+
+[[/images/screenshots/![SDL_Viewer_08.png]]
+
+
+### Terminal viewer, October 8, 2021
+
+The terminal viewer can provide rudimentary visualization in headless scenarios, including over ssh or on systems not
+without OpenGL capabilities.
+
+
+Using ansi and unicode:
+
+[[/images/screenshots/Terminal_Viewer_03.png]]
+
+Without ansi support and using ASCII (great for ssh viewing in linux built-in terminal!):
+
+[[/images/screenshots/Terminal_Viewer_04.png]]
+
+Handles anisotropic pixel width/height, more-or-less displaying the correct aspect ratio
+
+[[/images/screenshots/Terminal_Viewer_01.png]]
+
+Same as above, but with Gaussian noise added using PerturbPixels operation:
+
+[[/images/screenshots/Terminal_Viewer_02.png]]
+
+
+### Web interface, October 8, 2021
+
+The web interface exposes many of the operations available on the command line and interactive viewers, but on a remote
+server.
+
+[[/images/screenshots/Web_Interface.png]]
+
+[[/images/screenshots/Web_Interface_02.png]]
+
+
+### `DICOMautomaton` on Android, October 8, 2021
+
+`DICOMautomaton` CI binaries can be run on an Android phone (armv7) via Termux! It also works on similar emulated shells
+and the Android shell too. Static continuous integration builds are powered by musl libc and generally run without
+issues, though not all functionality is included.
+
+[[/images/screenshots/Termux_01.png]]
+
+
+### Frame rate stress tests, October 18, 2021
+
+A stress test of the SDL-based viewer with a mesh composed of 19 million triangles maintained a rate of 52 fps.
+The test mesh was extracted from an image array containing random noise using marching cubes. Exporting the mesh file in
+PLY format makes a 700 MB file. I couldn't find another program that would even open it. (EDIT: Meshlab can also open
+it, but only gets 1.5 fps!)
+
+[[/images/screenshots/SDL_Viewer_10.png]]
+
+
+### Animation example, October 19, 2021
+
+Here are animation examples showing the image auto-advance mechanism in the SDL viewer:
+
+[[/images/screenshots/SDL_Viewer_11.mp4]]
+
+[[/images/screenshots/SDL_Viewer_12.mp4]]
+
+
+### Deformation field visualization, October 29, 2021
+
+Inspecting a spatial deformable registration vector field that was converted to both a mesh representation and an image
+array:
+
+[[/images/screenshots/SDL_Viewer_13.png]]
+
+
+### Constructive solid geometry, December 3, 2021
+
+Constructive-solid geometry using signed-distance functions.
+
+[[/images/screenshots/SDL_Viewer_14.png]]
+
+
