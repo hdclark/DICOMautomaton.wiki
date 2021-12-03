@@ -11,42 +11,42 @@ Main view with images, meshes, and plots active:
 
 Contouring and image adjustment options:
 
-[[/images/screenshots/SDL_Viewer_02.png]]
+![SDL viewer](images/screenshots/SDL_Viewer_02.png)
 
 
 Script writing, compiling, and execution:
 
-[[/images/screenshots/SDL_Viewer_03.png]]
+![SDL viewer](images/screenshots/SDL_Viewer_03.png)
 
 
 Some operations to be added into scripts or run via command line:
 
-[[/images/screenshots/SDL_Viewer_05.png]]
+![SDL viewer](images/screenshots/SDL_Viewer_05.png)
 
 
 Scripts are plain text files!
 
-[[/images/screenshots/SDL_Viewer_09.png]]
+![SDL viewer](images/screenshots/SDL_Viewer_09.png)
 
 
 Drawing / image editing interface:
 
-[[/images/screenshots/SDL_Viewer_04.png]]
+![SDL viewer](images/screenshots/SDL_Viewer_04.png)
 
 
 Real-time plotting, row- and column-profiles at the current mouse position:
 
-[[/images/screenshots/SDL_Viewer_06.png]]
+![SDL viewer](images/screenshots/SDL_Viewer_06.png)
 
 
 Mesh viewing, wireframe:
 
-[[/images/screenshots/SDL_Viewer_07.png]]
+![SDL viewer](images/screenshots/SDL_Viewer_07.png)
 
 
 Mesh viewing, solid:
 
-[[/images/screenshots/SDL_Viewer_08.png]]
+![SDL viewer](images/screenshots/SDL_Viewer_08.png)
 
 
 ### Terminal viewer, October 8, 2021
@@ -57,19 +57,19 @@ without OpenGL capabilities.
 
 Using ansi and unicode:
 
-[[/images/screenshots/Terminal_Viewer_03.png]]
+![Terminal viewer](images/screenshots/Terminal_Viewer_03.png)
 
 Without ansi support and using ASCII (great for ssh viewing in linux built-in terminal!):
 
-[[/images/screenshots/Terminal_Viewer_04.png]]
+![Terminal viewer](images/screenshots/Terminal_Viewer_04.png)
 
 Handles anisotropic pixel width/height, more-or-less displaying the correct aspect ratio
 
-[[/images/screenshots/Terminal_Viewer_01.png]]
+![Terminal viewer](images/screenshots/Terminal_Viewer_01.png)
 
 Same as above, but with Gaussian noise added using PerturbPixels operation:
 
-[[/images/screenshots/Terminal_Viewer_02.png]]
+![Terminal viewer](images/screenshots/Terminal_Viewer_02.png)
 
 
 ### Web interface, October 8, 2021
@@ -77,11 +77,11 @@ Same as above, but with Gaussian noise added using PerturbPixels operation:
 The web interface exposes many of the operations available on the command line and interactive viewers, but on a remote
 server. Operations must be performed sequentially in a modal fashion.
 
-[[/images/screenshots/Web_Interface_01.png]]
+![Web interface](images/screenshots/Web_Interface_01.png)
 
-[[/images/screenshots/Web_Interface_02.png]]
+![Web interface](images/screenshots/Web_Interface_02.png)
 
-[[/images/screenshots/Web_Interface_03.png]]
+![Web interface](images/screenshots/Web_Interface_03.png)
 
 
 ### Android/Termux, October 8, 2021
@@ -90,7 +90,7 @@ server. Operations must be performed sequentially in a modal fashion.
 and the Android shell too. Static continuous integration builds are powered by musl libc and generally run without
 issues, though not all functionality is included.
 
-[[/images/screenshots/Termux_01.png]]
+![Terminal viewer](images/screenshots/Termux_01.png)
 
 
 ### Frame rate stress tests, October 18, 2021
@@ -100,26 +100,16 @@ The test mesh was extracted from an image array containing random noise using ma
 PLY format makes a 700 MB file. I couldn't find another program that would even open it. (EDIT: Meshlab can also open
 it, but only gets 1.5 fps!)
 
-[[/images/screenshots/SDL_Viewer_10.png]]
+![Polygon stress test](images/screenshots/SDL_Viewer_10.png)
 
 
 ### Animation example, October 19, 2021
 
 Here are animation examples showing the image auto-advance mechanism in the SDL viewer:
 
-https://user-images.githubusercontent.com/934858/138155501-693feb6f-f361-4a79-958a-4683d8f75218.mp4
+![<images/screenshots/SDL_Viewer_11.mp4>](images/screenshots/SDL_Viewer_11.mp4)
 
-https://user-images.githubusercontent.com/934858/138155819-73c5d626-2173-491c-ae86-b914418f2f13.mp4
-
-<video src="/images/screenshots/SDL_Viewer_11.mp4">
-<video src="https://user-images.githubusercontent.com/934858/138155501-693feb6f-f361-4a79-958a-4683d8f75218.mp4">
-</video>
-</video>
-
-<video src="/images/screenshots/SDL_Viewer_12.mp4">
-<video src="https://user-images.githubusercontent.com/934858/138155819-73c5d626-2173-491c-ae86-b914418f2f13.mp4">
-</video>
-</video>
+![<images/screenshots/SDL_Viewer_12.mp4>](images/screenshots/SDL_Viewer_12.mp4)
 
 
 ### Deformation field visualization, October 29, 2021
@@ -127,7 +117,7 @@ https://user-images.githubusercontent.com/934858/138155819-73c5d626-2173-491c-ae
 Inspecting a spatial deformable registration vector field that was converted to both a mesh representation and an image
 array:
 
-[[/images/screenshots/SDL_Viewer_13.png]]
+![SDL viewer](images/screenshots/SDL_Viewer_13.png)
 
 
 ### Constructive solid geometry, December 3, 2021
@@ -135,6 +125,6 @@ array:
 Constructive-solid geometry using signed-distance functions. Basic shapes, Boolean operations, and some 'finishing'
 effects like edge rounding (erosion) are present.
 
-[[/images/screenshots/SDL_Viewer_14.png]]
+![SDL viewer](images/screenshots/SDL_Viewer_14.png)
 
 
