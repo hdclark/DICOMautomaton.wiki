@@ -46,7 +46,7 @@ Mesh viewing, wireframe:
 
 Mesh viewing, solid:
 
-[[/images/screenshots/![SDL_Viewer_08.png]]
+[[/images/screenshots/SDL_Viewer_08.png]]
 
 
 ### Terminal viewer, October 8, 2021
@@ -75,14 +75,16 @@ Same as above, but with Gaussian noise added using PerturbPixels operation:
 ### Web interface, October 8, 2021
 
 The web interface exposes many of the operations available on the command line and interactive viewers, but on a remote
-server.
+server. Operations must be performed sequentially in a modal fashion.
 
-[[/images/screenshots/Web_Interface.png]]
+[[/images/screenshots/Web_Interface_01.png]]
 
 [[/images/screenshots/Web_Interface_02.png]]
 
+[[/images/screenshots/Web_Interface_03.png]]
 
-### `DICOMautomaton` on Android, October 8, 2021
+
+### Android/Termux, October 8, 2021
 
 `DICOMautomaton` CI binaries can be run on an Android phone (armv7) via Termux! It also works on similar emulated shells
 and the Android shell too. Static continuous integration builds are powered by musl libc and generally run without
@@ -105,9 +107,11 @@ it, but only gets 1.5 fps!)
 
 Here are animation examples showing the image auto-advance mechanism in the SDL viewer:
 
-[[/images/screenshots/SDL_Viewer_11.mp4]]
+<video src="/images/screenshots/SDL_Viewer_11.mp4" controls="controls">
+</video>
 
-[[/images/screenshots/SDL_Viewer_12.mp4]]
+<video src="/images/screenshots/SDL_Viewer_12.mp4" controls="controls">
+</video>
 
 
 ### Deformation field visualization, October 29, 2021
@@ -120,7 +124,8 @@ array:
 
 ### Constructive solid geometry, December 3, 2021
 
-Constructive-solid geometry using signed-distance functions.
+Constructive-solid geometry using signed-distance functions. Basic shapes, Boolean operations, and some 'finishing'
+effects like edge rounding (erosion) are present.
 
 [[/images/screenshots/SDL_Viewer_14.png]]
 
