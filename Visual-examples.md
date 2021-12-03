@@ -6,7 +6,7 @@ functionality evolves over time, and what functionality currently is (or is not)
 
 Main view with images, meshes, and plots active:
 
-![SDL viewer](../images/screenshots/SDL_Viewer_01.png)
+![SDL viewer](images/screenshots/SDL_Viewer_01.png)
 
 
 Contouring and image adjustment options:
