@@ -107,6 +107,10 @@ it, but only gets 1.5 fps!)
 
 Here are animation examples showing the image auto-advance mechanism in the SDL viewer:
 
+https://user-images.githubusercontent.com/934858/138155501-693feb6f-f361-4a79-958a-4683d8f75218.mp4
+
+https://user-images.githubusercontent.com/934858/138155819-73c5d626-2173-491c-ae86-b914418f2f13.mp4
+
 <video src="/images/screenshots/SDL_Viewer_11.mp4">
 <video src="https://user-images.githubusercontent.com/934858/138155501-693feb6f-f361-4a79-958a-4683d8f75218.mp4">
 </video>
