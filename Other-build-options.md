@@ -24,12 +24,12 @@ See `linux/`. Note that this method is experimental.
 ### `Nix`
 
 `DICOMautomaton` can also be built using the `Nix` package manager. See
-[nix/](../nix/).
+[nix/](../tree/master/nix/).
 
 Note that this method is experimental and may not provide all functionality.
 
 ### `Android` via `Termux`
 
 `DICOMautomaton` can be installed on `Android` inside a `Termux` environment
-(refer to guide in [documentation/](../documentation/)).
+(refer to guide in [documentation/](../tree/master/documentation/)).
 

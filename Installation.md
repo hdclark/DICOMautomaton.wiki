@@ -1,6 +1,6 @@
 
 
-### Quick start (`Linux` `x86_64`)
+### Quick Start (`Linux` `x86_64`)
 
 **[Download the latest AppImage artifact from the continuous integration server
 here](http://halclark.ca/ci/DICOMautomaton-latest-x86_64.AppImage)** or via:
@@ -37,7 +37,7 @@ Notes and caveats:
     <https://github.com/hdclark/DICOMautomaton> for sources and build scripts.
 
 
-### Quick start (Windows `x86_64`)
+### Quick Start (Windows `x86_64`)
 
 **[Download the latest Windows executable continuous integration artifacts
 here](https://gitlab.com/hdeanclark/DICOMautomaton/builds/artifacts/master/download?job=cross_compile_mxe)**
@@ -56,10 +56,18 @@ Notes and caveats:
     system offers OpenGL hardware-accelerated drivers.
 
 
-### Quick start (Mac)
+### Quick Start (Mac)
 
 Currently `DICOMautomaton` does not support `Mac` due to lack of hardware.
 `Docker` or the web interface might offer reasonable workarounds (see below).
+
+
+### Quick Start with Containerization
+
+`Docker` containers package up a complete build environment and provide a way
+for non-`Linux` systems to compile locally.
+
+See [containers](Containers).
 
 
 ### Compiling
@@ -73,21 +81,13 @@ binaries must be cross-compiled from a `Linux` system.
 See [compiling](Compiling).
 
 
-### Containerization
-
-`Docker` containers package up a complete build environment and provide a way
-for non-`Linux` systems to compile locally.
-
-See [containers](Containers).
-
-
 ### Continuous Integration
 
 Some `Arm` architectures and build variants are routinely built as part of
 continuous integration. These can be used, for example, to run `DICOMautomaton`
 on `Android` devices.
 
-See [continuous integration](Continuous-integration.md).
+See [continuous integration](Continuous-integration).
 
 ### Portable Binaries
 
