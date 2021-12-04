@@ -1,4 +1,24 @@
 
+### Pre-Built `Docker` Images
+
+`Docker` containers are available in three variants: using `Arch Linux`, `Debian`,
+or `Void Linux` base images. `Arch Linux` and `Void Linux` provide the latest
+upstream packages, whereas `Debian` provides greater portability since an older
+`glibc` is used. `Arch Linux` builds use `glibc` whereas `Void Linux` builds use
+`musl`.
+
+Build base images contain all dependencies and requirements necessary to compile
+`DICOMautomaton`, but may not themselves contain `DICOMautomaton`. The latest
+successfully-built base images are available from `Docker Hub`:
+
+  - [![Arch Linux](https://img.shields.io/badge/Latest_Docker_Build_Base-Arch_Linux-brightgreen)](https://hub.docker.com/r/hdclark/dcma_build_base_arch)
+
+  - [![Debian OldStable](https://img.shields.io/badge/Latest_Docker_Build_Base-Debian_oldstable-brightgreen)](https://hub.docker.com/r/hdclark/dcma_build_base_debian_oldstable)
+
+  - [![Void Linux](https://img.shields.io/badge/Latest_Docker_Build_Base-Void_Linux-brightgreen)](https://hub.docker.com/r/hdclark/dcma_build_base_void)
+
+  - [![MXE](https://img.shields.io/badge/Latest_Docker_Build_Base-MXE-brightgreen)](https://hub.docker.com/r/hdclark/dcma_build_base_mxe)
+
 ### Building `Docker` Images
 
 `DICOMautomaton` can be built as a `Docker` image. This method automatically
@@ -23,24 +43,4 @@ script:
 and a container can be run interactively with the convenience script:
 
      $>  ./docker/scripts/arch/Run_Container_Interactively.sh
-
-### Pre-Built `Docker` Images
-
-`Docker` containers are available in three variants: using `Arch Linux`, `Debian`,
-or `Void Linux` base images. `Arch Linux` and `Void Linux` provide the latest
-upstream packages, whereas `Debian` provides greater portability since an older
-`glibc` is used. `Arch Linux` builds use `glibc` whereas `Void Linux` builds use
-`musl`.
-
-Build base images contain all dependencies and requirements necessary to compile
-`DICOMautomaton`, but may not themselves contain `DICOMautomaton`. The latest
-successfully-built base images are available from `Docker Hub`:
-
-  - [![Arch Linux](https://img.shields.io/badge/Latest_Docker_Build_Base-Arch_Linux-brightgreen)](https://hub.docker.com/r/hdclark/dcma_build_base_arch)
-
-  - [![Debian OldStable](https://img.shields.io/badge/Latest_Docker_Build_Base-Debian_oldstable-brightgreen)](https://hub.docker.com/r/hdclark/dcma_build_base_debian_oldstable)
-
-  - [![Void Linux](https://img.shields.io/badge/Latest_Docker_Build_Base-Void_Linux-brightgreen)](https://hub.docker.com/r/hdclark/dcma_build_base_void)
-
-  - [![MXE](https://img.shields.io/badge/Latest_Docker_Build_Base-MXE-brightgreen)](https://hub.docker.com/r/hdclark/dcma_build_base_mxe)
 
