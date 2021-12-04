@@ -107,10 +107,13 @@ it, but only gets 1.5 fps!)
 
 Here are animation examples showing the image auto-advance mechanism in the SDL viewer:
 
-![[Animation 1](images/screenshots/SDL_Viewer_11.mp4)](images/screenshots/SDL_Viewer_11.mp4)
+![](images/screenshots/SDL_Viewer_11.mp4)
 
-![[Animation 2](images/screenshots/SDL_Viewer_12.mp4)](images/screenshots/SDL_Viewer_12.mp4)
+[Animation 1](images/screenshots/SDL_Viewer_11.mp4)
 
+![](images/screenshots/SDL_Viewer_12.mp4)
+
+[Animation 2](images/screenshots/SDL_Viewer_12.mp4)
 
 ### Deformation field visualization, October 29, 2021
 
