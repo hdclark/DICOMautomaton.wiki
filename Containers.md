@@ -1,4 +1,8 @@
 
+`DICOMautomaton` can be built as a `Docker` image. This method automatically
+handles installation of all dependencies. The resulting image can be run
+interactively or accessed through a web server.
+
 ### Pre-Built `Docker` Images
 
 `Docker` containers are available in three variants: using `Arch Linux`, `Debian`,
@@ -20,10 +24,6 @@ successfully-built base images are available from `Docker Hub`:
   - [![MXE](https://img.shields.io/badge/Latest_Docker_Build_Base-MXE-brightgreen)](https://hub.docker.com/r/hdclark/dcma_build_base_mxe)
 
 ### Building `Docker` Images
-
-`DICOMautomaton` can be built as a `Docker` image. This method automatically
-handles installation of all dependencies. The resulting image can be run
-interactively or accessed through a web server.
 
 In order to build the `Docker` image, you will need `git`, `Docker`, and a
 `bash` shell. On `Windows` systems the `git` shell should be used. To build the
