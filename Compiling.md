@@ -2,6 +2,32 @@
 Compile from source to get all functionality and ensure compatibility with your
 system.
 
+## Dependencies
+
+Dependencies are listed in [PKGBUILD](PKGBUILD) using Arch Linux package naming
+conventions, and in [CMakeLists.txt](CMakeLists.txt) using Debian package naming
+conventions.
+
+There are scripts (meant to be run inside `Docker` containers) to install all
+dependencies, but these are not recommended for end-users. See
+[docker/build_bases/](../tree/master/docker/build_bases/) for the
+'implementation' scripts.
+
+Notably, `DICOMautomaton` depends on the author's `Ygor`, `Explicator`, and
+`YgorClustering` projects which are hosted at:
+
+  - `Ygor`: <https://gitlab.com/hdeanclark/Ygor> and
+    <https://github.com/hdclark/Ygor>.
+
+  - `Explicator`: <https://gitlab.com/hdeanclark/Explicator> and
+    <https://github.com/hdclark/Explicator>.
+
+  - `YgorClustering` (needed only for compilation):
+    <https://gitlab.com/hdeanclark/YgorClustering> and
+    <https://github.com/hdclark/YgorClustering>.
+
+## Compiling
+
 `DICOMautomaton` uses `CMake`. Use the usual commands to compile on `Linux`:
 
      $>  git clone https://gitlab.com/hdeanclark/DICOMautomaton/ && cd DICOMautomaton/ # or
