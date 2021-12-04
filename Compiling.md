@@ -4,15 +4,16 @@ system.
 
 ## Dependencies
 
-Dependencies are listed in [PKGBUILD](../tree/master/PKGBUILD) using `Arch
-Linux` package naming conventions, and in
-[CMakeLists.txt](../tree/master/CMakeLists.txt) using `Debian` package naming
-conventions.
+Dependencies are listed in
+[PKGBUILD](https://github.com/hdclark/DICOMautomaton/tree/master/PKGBUILD) using
+`Arch Linux` package naming conventions, and in
+[CMakeLists.txt](https://github.com/hdclark/DICOMautomaton/tree/master/CMakeLists.txt)
+using `Debian` package naming conventions.
 
 There are scripts (meant to be run inside `Docker` containers) to install all
 dependencies, but these are not recommended for end-users. See
-[docker/build_bases/](../tree/master/docker/build_bases/) for the
-'implementation' scripts.
+[docker/build_bases/](https://github.com/hdclark/DICOMautomaton/tree/master/docker/build_bases/)
+for the 'implementation' scripts.
 
 Notably, `DICOMautomaton` depends on the author's `Ygor`, `Explicator`, and
 `YgorClustering` projects which are hosted at:
