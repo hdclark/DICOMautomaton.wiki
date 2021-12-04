@@ -7,9 +7,12 @@ If you're curious what `DICOMautomaton` looks like, and how it can be used, [scr
 
 ### Getting started
 
-If you're looking to getting started with `DICOMautomaton`, please see the installation instructions and tutorials:
+If you're looking to getting started with `DICOMautomaton`, please first see the installation instructions:
+
 
 - [Installation instructions](Installation)
+
+and then the tutorials:
 
 - [Viewing image arrays](Viewing-image-arrays)
 
