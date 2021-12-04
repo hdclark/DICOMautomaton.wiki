@@ -1,3 +1,4 @@
+
 In this tutorial, we'll open a 3D CT scan for viewing.
 
 ### Getting `DICOMautomaton`
@@ -19,12 +20,12 @@ Normally DICOM image files (CT, MR, PET, ...) would be selected, but we'll use F
 
 ### Reordering images
 
-Files lacking appropriate metadata (such as FITS files) might be loaded in the wrong order, so we’ll re-order them
+Files lacking appropriate metadata (such as FITS files) might be loaded in the wrong order, so we'll re-order them
 according to the position in 3D space.
 
 ![](images/tutorial01/reorder_images_custom.png)
 
-Edit the script (note the trailing ‘,’ on the “ImageSelection …” line) and click the `Run` button. (Congratulations! You
+Edit the script (note the trailing ',' on the "ImageSelection _" line) and click the `Run` button. (Congratulations! You
 just ran your first `DICOMautomaton` script!)
 
 ![](images/tutorial01/reorder_images_custom_2.png)
