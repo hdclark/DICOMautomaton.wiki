@@ -4,8 +4,9 @@ system.
 
 ## Dependencies
 
-Dependencies are listed in [PKGBUILD](PKGBUILD) using Arch Linux package naming
-conventions, and in [CMakeLists.txt](CMakeLists.txt) using Debian package naming
+Dependencies are listed in [PKGBUILD](../tree/master/PKGBUILD) using `Arch
+Linux` package naming conventions, and in
+[CMakeLists.txt](../tree/master/CMakeLists.txt) using `Debian` package naming
 conventions.
 
 There are scripts (meant to be run inside `Docker` containers) to install all
