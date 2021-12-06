@@ -34,7 +34,6 @@ Notably, `DICOMautomaton` depends on the author's `Ygor`, `Explicator`, and
 
      $>  git clone https://gitlab.com/hdeanclark/DICOMautomaton/ && cd DICOMautomaton/ # or
      $>  git clone https://github.com/hdclark/DICOMautomaton/ && cd DICOMautomaton/
-     $>  cd /path/to/source/directory
      $>  mkdir build && cd build/
 
 Then, if building for `Debian`:
@@ -48,12 +47,11 @@ Or, if building for `Arch Linux`:
      $>  rsync -aC --exclude build ../ ./
      $>  makepkg --syncdeps --noconfirm # Optionally also [--install].
 
-Otherwise, if installing directly (i.e., by-passing your package manager):
+Otherwise, if installing directly (i.e., bypassing your package manager):
 
      $>  cmake ../ -DCMAKE_INSTALL_PREFIX=/usr
      $>  make && sudo make install
 
 Direct installation on non-`Linux` systems is not officially supported. However,
-`Docker` images can be built that are portable across non-`Linux` systems (see
-below). 
+`Docker` images can be built that are portable across non-`Linux` systems. 
 
