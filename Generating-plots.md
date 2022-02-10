@@ -88,6 +88,8 @@ sometimes contain uncertainty estimates).
  
 ![File contents](images/tutorial02/exported_line_sample.png)
 
+Note that these files can also be imported into DICOMautomaton, including
+metadata.
 
 ### Conclusion
 
