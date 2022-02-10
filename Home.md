@@ -16,5 +16,7 @@ and then the tutorials:
 
 - [Viewing image arrays](Viewing-image-arrays)
 
+- [Generating plots](Generating-plots)
+
 
 
