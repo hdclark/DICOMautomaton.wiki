@@ -18,5 +18,6 @@ and then the tutorials:
 
 - [Generating plots](Generating-plots)
 
+- [Extracting surface meshes](Extracting-meshes)
 
 
