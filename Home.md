@@ -20,4 +20,6 @@ and then the tutorials:
 
 - [Extracting surface meshes](Extracting-meshes)
 
+- [Rigid image registration](Rigid-image-registration)
+
 
