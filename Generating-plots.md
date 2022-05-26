@@ -59,7 +59,7 @@ typed.
 If you want to save a plot, left-button click mouse while hovering an image. You
 should get a pop-up asking to name the plot.
 
-![Enable viewer](images/tutorial02/save-_as.png)
+![Enable viewer](images/tutorial02/save_as.png)
 
 The plot selection dialog box will open and you can select which plots to show.
 
