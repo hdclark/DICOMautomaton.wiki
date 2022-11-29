@@ -1,6 +1,6 @@
 
 
-### Quick Start (`Linux` `x86_64`)
+### Quick Start (Linux `x86_64`)
 
 **[Download the latest AppImage artifact from the continuous integration server
 here](http://halclark.ca/ci/DICOMautomaton-latest-x86_64.AppImage)** or via:
