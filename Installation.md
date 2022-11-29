@@ -40,7 +40,7 @@ Notes and caveats:
 ### Quick Start (Windows `x86_64`)
 
 **[Download the latest Windows executable continuous integration artifacts
-here](https://gitlab.com/hdeanclark/DICOMautomaton/builds/artifacts/master/download?job=cross_compile_mxe)**
+here](https://gitlab.com/hdeanclark/DICOMautomaton/-/jobs/artifacts/master/download?job=cross_compile_mxe)**
 
 After unpacking the zip archive, locate binary
 `usr/bin/dicomautomaton_dispatcher.exe` which provides a graphical interface.
