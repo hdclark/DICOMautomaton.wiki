@@ -130,4 +130,12 @@ effects like edge rounding (erosion) are present.
 
 ![SDL viewer](images/screenshots/SDL_Viewer_14.png)
 
+### Animation example, March 13, 2024
+
+Another example showing how the SDL viewer auto-advance feature can be used for animation (MR Angiography):
+
+![](images/screenshots/SDL_Viewer_15.mp4)
+
+[Animation](images/screenshots/SDL_Viewer_15.mp4)
+
 
